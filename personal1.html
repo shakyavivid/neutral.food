@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>neutral.food</title>
+
+
+  <style>
+      /* CSS styles can be added here or in a separate CSS file */
+      body {
+          font-family: Outfit, sans-serif;
+
+          margin: 0;
+          padding: 0;
+      }
+      header {
+          background-color: #CADD98;
+          padding: 20px;
+          text-align: left;
+      }
+      nav {
+          background-color: #333;
+          color: #fff;
+          padding: 10px;
+          text-align: center;
+      }
+      nav a {
+          color: #fff;
+          text-decoration: none;
+          padding: 10px;
+      }
+      nav a:hover {
+          background-color: #555;
+      }
+      footer {
+          background-color: #333;
+          color: #fff;
+          text-align: left;
+          padding: 20px;
+          position: fixed;
+          bottom: 0;
+          width: 100%;}
+  </style>
+
+
+</head>
+<style>
+  /* CSS styles can be added here or in a separate CSS file */
+  body {
+      font-family: Outfit, sans-serif;
+
+
+      padding: 0;
+  }
+  header {
+      background-color: #CADD98;
+      padding: 20px;
+      text-align: left;
+  }
+  nav {
+      font-family: 'Outfit', sans-serif;  background-color: #1C1919;
+        color: #fff;
+        padding: 10px;
+        text-align: center;
+    }
+    nav a {
+      font-family: 'Outfit', sans-serif;
+        color: #fff;
+        text-decoration: none;
+        padding: 10px;
+    }
+    nav a:hover {
+        background-color: #555;
+    }
+    footer {
+        background-color: #333;
+        color: #fff;
+        text-align: left;
+        padding: 10px;
+        position: fixed;
+        bottom: 0;
+        width: 100%;}
+</style>
+
+</head>
+<body>
+  <header>
+    <h1 style="font-family: 'Outfit', sans-serif; font-size: 30px; font-color: Black">neutral.food</h1>
+    <h2 style="font-family: 'Outfit', sans-serif; font-size: 15px;font-color: Black">Guide for your heatly diet.</h2>
+  </header>
+  <nav>
+        <a href="neutralfood.html">Home</a>
+        <a href="Personal.html">Personal</a>
+        <a href="Allergies.html">Allergies</a>
+        <a href="fodmaps.html">FODMAPs</a>
+    </nav>
+
+
+<head>
+  <title>User Profile Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h3>User Profile</h3>
+  <form>
+    <h4>Personal Information</h4>
+    <label for="firstName">First Name:</label>
+    <input type="text" id="firstName" name="firstName" required><br><br>
+    <label for="lastName">Last Name:</label>
+    <input type="text" id="lastName" name="lastName" required><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <h4>Dietary Preferences</h4>
+    <label for="allergies">Allergies:</label>
+    <select id="allergies" name="allergies[]" multiple required>
+      <option value="">Select Allergies (optional)</option>
+      <option value="peanut">Peanuts</option>
+      <option value="dairy">Dairy</option>
+      <option value="gluten">Gluten</option>
+      <option value="shellfish">Shellfish</option>
+      </select><br><br>
+    <label for="diets">Diets:</label>
+    <select id="diets" name="diets[]" multiple required>
+      <option value="">Select Diets (optional)</option>
+      <option value="vegetarian">Vegetarian</option>
+      <option value="vegan">Vegan</option>
+      <option value="pescatarian">Pescatarian</option>
+      <option value="Everything">Everything</option>
+      </select><br><br>
+    <label for="fodmaps">Fodmaps:</label>
+    <select id="fodmaps" name="fodmaps[]" multiple required>
+      <option value="">Select Fodmaps (optional)</option>
+      <option value="fructose">Fructose</option>
+      <option value="lactose">Lactose</option>
+      <option value="fructan">Fructan</option>
+      </select><br><br>
+    <button type="submit">Submit</button>
+  </form>
+
+
+
+
+  </html>

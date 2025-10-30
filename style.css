@@ -1,0 +1,88 @@
+body {
+  font-family: Outfit, sans-serif;
+
+  background-color: #F8F8FF; /* Light gray background */
+  margin: 0px;
+}
+
+
+form {
+  border: 30px solid #F8F8FF; /* Thin gray border */
+  padding: 15px;
+  border-radius: 5px;
+  background-color: white;
+  margin: 0 auto;
+
+   /* White background for the form */
+}
+
+h2 {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+h3 {
+  margin-top: 15px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333; /* Dark gray text color */
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input[type="text"],
+input[type="email"] {
+  width: 30%; /* Adjust width as needed */
+  padding: 8px;
+  border: 1px solid #CCC; /* Gray border for input fields */
+  border-radius: 3px;
+}
+
+/* Container for email label and input */
+.email-container {
+  display: flex; /* Enable Flexbox layout */
+  justify-content: space-between; /* Distribute elements horizontally */
+}
+
+.email-container label {
+  /* Adjust width and margin as needed for spacing */
+  width: fit-content; /* Shrink label to fit its content */
+  margin-right: 10px; /* Add space between label and input */
+}
+
+.email-container input[type="email"] {
+  width: 30%; /* Make the input field fill the remaining space */
+}
+
+
+select {
+  width: 50%;
+  padding: 8px;
+  border: 1px solid #CCC; /* Gray border for dropdowns */
+  border-radius: 3px;
+}
+
+button {
+  background-color: #4CAF50; /* Green background for submit button */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  margin-top: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto; /* Center the button horizontally */
+}
+
+/* Optional: Style for required fields */
+
+input[required]:invalid {
+  /* Your styles for invalid required fields */
+}

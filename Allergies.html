@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>neutral.food</title>
+
+
+  <style>
+      /* CSS styles can be added here or in a separate CSS file */
+      body {
+          font-family: 'Outfit', sans-serif;
+          margin: 0;
+          padding: 0;
+      }
+      header {
+          background-color: #CADD98;
+          padding: 20px;
+          text-align: left;
+      }
+      nav {
+          background-color: #1C1919;
+          color: #fff;
+          padding: 10px;
+          text-align: center;
+      }
+      nav a {
+          color: #fff;
+          text-decoration: none;
+          padding: 10px;
+      }
+      nav a:hover {
+          background-color: #555;
+      }
+      footer {
+          background-color: #333;
+          color: #fff;
+          text-align: left;
+          padding: 10px;
+          position: fixed;
+          bottom: 0;
+          width: 100%;
+      }
+      .search-container {
+          text-align: center;
+          padding: 20px;
+      }
+      .search-input {
+          padding: 10px;
+          width: 300px;
+          border: 1px solid #ccc;
+          border-radius: 5px;
+          font-size: 16px;
+      }
+      .search-button {
+          padding: 10px 20px;
+          background-color: #4CAF50;
+          color: white;
+          border: none;
+          border-radius: 5px;
+          cursor: pointer;
+          font-size: 16px;
+      }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1 style="font-size: 30px;">neutral.food</h1>
+    <h2 style="font-size: 15px;">Guide for your healthy diet.</h2>
+  </header>
+  <nav>
+        <a href="neutralfood.html">Home</a>
+        <a href="Personal.html">Personal</a>
+        <a href="Allergies.html">Allergies</a>
+        <a href="fodmaps.html">FODMAPs</a>
+  </nav>
+  <br>
+  <br>
+  <br>
+  <div class="search-container">
+      <input type="text" class="search-input" id="foodSearch" placeholder="Enter food item...">
+      <button class="search-button" onclick="searchFood()">Search</button>
+  </div>
+
+  <script>
+      function searchFood() {
+          var input = document.getElementById("foodSearch").value;
+          // You can add code here to fetch data from a database about the food item
+          // and display the results accordingly
+          alert("You searched for: " + input);
+      }
+  </script>
+  <style>
+  table{border-spacing: 15px}
+  th, table {border: 3px solid black; margin-top: 20px; margin-left: 20px}
+  </style>
+  <h3 style="font-size: 40px; text-align: Center; font-family:: 'Courier', monospace;">Know Your Food</h3>
+  <div class="image">
+      <img src="apples.jpg" alt="app">
+  </div>
+
+</body>
+</html>

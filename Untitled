@@ -1,0 +1,30 @@
+<?php
+// Database connection
+$servername = "local";
+$username = "vivid";
+$password = "ichinisanshi5";
+$dbname = "neutral_food";
+
+$conn = new mysqli($servername, $username, $password, $dbname);
+if ($conn->connect_error) {
+  die("Connection failed: " . $conn->connect_error);
+}
+
+// Form data
+$name = $_POST['name'];
+$email = $_POST['email'];
+$allergies = $_POST['allergies'];
+$diets = $_POST['diets'];
+$fodmap = $_POST['fodmap'];
+
+// SQL query to insert data into database
+$sql = "INSERT INTO User_Information (name, email, allergies, diets, fodmap) VALUES ('$name', '$email', '$allergies', '$diets', '$fodmap')";
+
+if ($conn->query($sql) === TRUE) {
+  echo "New record created successfully";
+} else {
+  echo "Error: " . $sql . "<br>" . $conn->error;
+}
+
+$conn->close();
+?>
